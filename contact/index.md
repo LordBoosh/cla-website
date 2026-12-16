@@ -8,7 +8,7 @@ summary: "Call, email or drop by the office in Yarmouth."
 - **Email:** [{{ c.email }}](mailto:{{ c.email }})
 - **Office hours:** {{ c.office_hours }}
 - **Address:** {{ c.address }} ([map]({{ c.map_url }}))
-- **Social:** [Facebook group]({{ c.facebook }}) · [Instagram]({{ c.instagram }})
+- **Facebook:** [Join our Facebook group]({{ c.facebook }})
 
 {% if site.data.forms.contact != "" %}
 ## Send us a message

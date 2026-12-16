@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Home
+hero_image: /assets/images/home-traps-at-sea.jpg
 description: "The Coldwater Lobster Association represents lobster fishermen in LFA 34 and LFA 35 in southwest Nova Scotia: membership, safety, research and news."
 ---
 

@@ -15,8 +15,6 @@ Directors serve two-year terms. They oversee the association's operations and st
 | Robert Timmons | Vice President | Meteghan |
 | Jason Fevens | Treasurer and Secretary | Argyle |
 
-Tommy Amirault is a sixth-generation fisherman with 36 years in the commercial fishery, 24 of them as captain of his own vessel. He was a founding director in 2014.
-
 ## Directors
 
 | Name | Home port |
