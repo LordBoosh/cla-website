@@ -1,7 +1,5 @@
 ---
 title: Safety
-summary: "Courses, regulations and resources to keep crews safe."
+summary: "Courses, regulations and free resources to help every crew get home safe."
 list_section: true
 ---
-
-

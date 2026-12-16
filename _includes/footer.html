@@ -5,12 +5,14 @@
       <p>{{ site.data.contact.address }}</p>
     </div>
     <div>
-      <p>Phone: <a href="tel:{{ site.data.contact.phone | remove: ' ' | remove: '(' | remove: ')' | remove: '-' }}">{{ site.data.contact.phone }}</a></p>
+      <p>Phone: <a href="tel:+1{{ site.data.contact.phone | remove: ' ' | remove: '(' | remove: ')' | remove: '-' }}">{{ site.data.contact.phone }}</a></p>
       <p>Email: <a href="mailto:{{ site.data.contact.email }}">{{ site.data.contact.email }}</a></p>
       <p>Office hours: {{ site.data.contact.office_hours }}</p>
     </div>
     <div>
       <p><a href="{{ '/contact/' | relative_url }}">Contact us</a></p>
+      <p><a href="{{ site.data.contact.facebook }}">Facebook group</a></p>
+      <p><a href="{{ site.data.contact.instagram }}">Instagram</a></p>
       <p><a href="{{ '/privacy/' | relative_url }}">Privacy policy</a></p>
     </div>
   </div>

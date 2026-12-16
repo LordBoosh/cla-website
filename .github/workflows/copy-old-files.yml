@@ -1,0 +1,33 @@
+# One-time helper: copies PDFs from the old WordPress site into assets/files/
+# so they keep working after the domain moves. Removed once it has run.
+name: Copy files from old site
+
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["scripts/old-files.txt"]
+
+permissions:
+  contents: write
+
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Download files
+        run: |
+          mkdir -p assets/files
+          while read -r url; do
+            [ -z "$url" ] && continue
+            name="$(basename "$url")"
+            curl -fsSL --retry 3 -o "assets/files/$name" "$url" && echo "ok $name" || echo "FAILED $url"
+          done < scripts/old-files.txt
+          ls -la assets/files
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/files
+          git commit -m "Copy PDFs from the old website" || echo "nothing to commit"
+          git push
