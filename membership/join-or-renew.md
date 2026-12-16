@@ -16,6 +16,15 @@ New member? Ask the office about the new-member discount.
 
 ## How to pay
 
+{% if m.paypal_button_id != "" %}
+- **Online with PayPal or a credit card:**
+  <form class="paypal" action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+    <input type="hidden" name="cmd" value="_s-xclick">
+    <input type="hidden" name="hosted_button_id" value="{{ m.paypal_button_id }}">
+    <input type="hidden" name="currency_code" value="CAD">
+    <button class="button" type="submit">Pay {{ m.dues }} with PayPal</button>
+  </form>
+{% endif %}
 - **eTransfer** to [{{ c.etransfer_email }}](mailto:{{ c.etransfer_email }}). Put your licence number in the message.
 - **Cheque** payable to Coldwater Lobster Association, mailed to {{ c.address }}.
 - **In person** at the office, {{ c.office_hours }}.

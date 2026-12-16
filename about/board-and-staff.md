@@ -31,7 +31,6 @@ Tommy Amirault is a sixth-generation fisherman with 36 years in the commercial f
 
 ## Staff
 
-- **Heather Mulock**, Executive Director, runs the office day to day and leads communication with members.
-- **Dustin Newell**, Program Coordinator, supports the Executive Director, works with partners and reviews government policy.
+- **Dustin Newell**, Program Coordinator, works with members and partners and reviews government policy.
 
 Reach the office at [{{ site.data.contact.email }}](mailto:{{ site.data.contact.email }}) or {{ site.data.contact.phone }}.

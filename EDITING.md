@@ -51,6 +51,10 @@ Create a page in `research/projects/` (copy an existing one). In the top section
 
 The contact and membership forms use Formspree (free for up to 50 messages a month). Sign up at formspree.io with the office email, create a form, and paste its ID into `_data/forms.yml`. Until then, those pages show the phone number and email instead.
 
+## Turn on PayPal payments
+
+In your PayPal business account, create a "Buy Now" button for the membership dues. PayPal gives you a hosted button ID (letters and numbers). Paste it between the quotes after `paypal_button_id:` in `_data/membership.yml`. A "Pay with PayPal" button then appears on the Join or renew page.
+
 ## Change contact details, office hours or dues
 
 These show on many pages but live in one place:

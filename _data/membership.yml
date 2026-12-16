@@ -7,3 +7,8 @@ applies_to: "All members, LFA 34 and LFA 35"
 bycatch_note: >-
   Membership dues do not include the bycatch (at-sea data collection) fee.
   That fee is paid separately to the Southwest Lobster Science Society.
+
+# PayPal "Buy Now" button for paying dues online. Create the button in your
+# PayPal business account, then paste its hosted button ID here (it looks like
+# ABCDEFG123456). While this is empty, no PayPal button is shown.
+paypal_button_id: ""
