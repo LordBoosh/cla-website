@@ -12,11 +12,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
 // Fades the home page photo out slowly as you scroll down.
 document.addEventListener("DOMContentLoaded", function () {
-  var photo = document.querySelector(".home-photo img");
+  var photo = document.querySelector(".home-photo");
   if (!photo || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   var ticking = false;
   function update() {
-    var h = photo.parentElement.offsetHeight || 1;
+    var h = photo.offsetHeight || 1;
     var fade = Math.min(window.scrollY / (h * 1.2), 1);
     photo.style.opacity = String(1 - fade);
     ticking = false;
