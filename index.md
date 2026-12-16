@@ -40,6 +40,17 @@ description: "The Coldwater Lobster Association represents lobster fishermen in 
   </li>
 </ul>
 
+<section class="feature">
+  <img src="{{ '/assets/images/almq-lobster.jpg' | relative_url }}" alt="Close-up of a hard-shell lobster in a tote on a fishing boat. Photo © Southwest Lobster Science Society." width="1200" height="800" loading="lazy">
+  <div class="feature-text">
+    <p class="eyebrow">Our research</p>
+    <h2>Atlantic Lobster Moult and Quality Survey</h2>
+    <p>Each season, fishermen, buyers and scientists at Université Sainte-Anne sample lobsters across LFAs 33 and 34 for shell hardness, blood protein and moult stage. It is one of the lobster industry's most important scientific data sets, and helps everyone know what quality to expect at the start of the season.</p>
+    <p><a class="button" href="{{ '/research/projects/lobster-moult-and-quality/' | relative_url }}">See the survey and reports</a></p>
+    <p class="feature-link"><a href="{{ '/assets/files/LQ_2026-Preseason-Summary-Report-rev2.pdf' | relative_url }}">Latest: 2026-27 pre-season report (PDF)</a></p>
+  </div>
+</section>
+
 <h2>Latest news</h2>
 <ul class="post-list">
 {% for post in site.posts limit: 3 %}
