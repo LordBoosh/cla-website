@@ -21,4 +21,4 @@ Many in the industry were wary of acoustic-release gear, so we wanted fishermen 
 
 An independent third party wrote the final assessment, which was presented to DFO national headquarters.
 
-- [An evaluation of at-sea field trials for ropeless fishing gear (PDF)](https://www.coldwaterlobster.ca/wp-content/uploads/2020/03/An-Evaluation-of-At-Sea-Field-Trials-for-Ropeless-Fishing-Gear.pdf)
+- [An evaluation of at-sea field trials for ropeless fishing gear (PDF)]({{ '/assets/files/An-Evaluation-of-At-Sea-Field-Trials-for-Ropeless-Fishing-Gear.pdf' | relative_url }})

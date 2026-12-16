@@ -30,16 +30,26 @@ themselves about two minutes after you save.
    ```
    ---
    title: Season opening notice
+   category: DFO notice
    ---
 
    The text of the news item goes here.
    ```
 
-4. Click **Commit changes**. It appears at the top of the News page and on the home page.
+4. Use `category: News` for association news, or `category: DFO notice` for notices.
+5. Click **Commit changes**. It appears at the top of the News page and on the home page.
 
 To attach a PDF (such as a DFO notice), upload it into the `assets/files` folder with **Add file > Upload files**, then link to it in the news item:
 `[Read the notice (PDF)](/cla-website/assets/files/notice-name.pdf)`
 (After launch, drop the `/cla-website` part.)
+
+## Add a research project
+
+Create a page in `research/projects/` (copy an existing one). In the top section, `project: current` lists it under research projects, and `project: past` lists it under past projects. `order` sets its position.
+
+## Turn on the online forms
+
+The contact and membership forms use Formspree (free for up to 50 messages a month). Sign up at formspree.io with the office email, create a form, and paste its ID into `_data/forms.yml`. Until then, those pages show the phone number and email instead.
 
 ## Change contact details, office hours or dues
 
@@ -47,6 +57,7 @@ These show on many pages but live in one place:
 
 - `_data/contact.yml`: address, phone, email, office hours
 - `_data/membership.yml`: dues and the bycatch fee note
+- `_data/king_lobster.yml`: the King Lobster issue list
 
 Edit the text between the quotes and commit. Every page updates.
 

@@ -32,39 +32,39 @@ Below is a quick guide for each hull length, with a printable checklist. **It is
 - 15 m heaving line.
 - One 1A:5B:C extinguisher, plus a second if you have fuel-burning appliances.
 - A manual propelling device, such as oars or a paddle.
-- [Printable checklist: under 6 m (PDF)](https://www.coldwaterlobster.ca/wp-content/uploads/2018/01/FVS-checklist_less-than-6m.pdf)
+- [Printable checklist: under 6 m (PDF)]({{ '/assets/files/FVS-checklist_less-than-6m.pdf' | relative_url }})
 
 ## 6 m to 9 m (19 ft 8 in to 29 ft 6 in)
 
 - 6 pyrotechnic distress signals.
 - 15 m heaving line, or a lifebuoy with 15 m of buoyant line.
 - One 2A:10B:C extinguisher (a second if you have fuel-burning appliances), plus a 10B:C at the engine space entrance.
-- [Printable checklist: 6 to 9 m (PDF)](https://www.coldwaterlobster.ca/wp-content/uploads/2018/01/FVS-checklist_6-9m.pdf)
+- [Printable checklist: 6 to 9 m (PDF)]({{ '/assets/files/FVS-checklist_6-9m.pdf' | relative_url }})
 
 ## 9 m to 12 m (29 ft 6 in to 39 ft 4 in)
 
 - 6 pyrotechnic distress signals and a signalling mirror.
 - 15 m heaving line and a lifebuoy with 15 m of buoyant line.
 - 2A:10B:C extinguishers, a 10B:C at the engine space, a fire axe and a bucket.
-- [Printable checklist: 9 to 12 m (PDF)](https://www.coldwaterlobster.ca/wp-content/uploads/2018/01/FVS-checklist_9-12m.pdf)
+- [Printable checklist: 9 to 12 m (PDF)]({{ '/assets/files/FVS-checklist_9-12m.pdf' | relative_url }})
 
 ## 12 m to 15 m (39 ft 4 in to 49 ft 2 in)
 
 - 12 pyrotechnic distress signals and a signalling mirror.
 - 30 m heaving line and a SOLAS lifebuoy.
 - 2A:10B:C extinguishers, a 10B:C at the engine space, a fire axe and a bucket.
-- [Printable checklist: 12 to 15 m (PDF)](https://www.coldwaterlobster.ca/wp-content/uploads/2018/01/FVS-checklist_12-15m.pdf)
+- [Printable checklist: 12 to 15 m (PDF)]({{ '/assets/files/FVS-checklist_12-15m.pdf' | relative_url }})
 
 ## Over 15 m (49 ft 2 in)
 
 - 12 pyrotechnic distress signals and a signalling mirror.
 - 30 m heaving line and two SOLAS lifebuoys (one with a self-igniting light).
 - 2A:20B:C extinguishers, including at each accommodation space, a 20B:C at the engine space, a fire axe and two buckets.
-- [Printable checklist: over 15 m (PDF)](https://www.coldwaterlobster.ca/wp-content/uploads/2018/01/FVS-checklist_15m.pdf)
+- [Printable checklist: over 15 m (PDF)]({{ '/assets/files/FVS-checklist_15m.pdf' | relative_url }})
 
 ## Nova Scotia workplace safety
 
 Fishing vessels are also workplaces under Nova Scotia's Occupational Health and Safety Act.
 
-- [Nova Scotia OHS requirements checklist (PDF)](https://www.coldwaterlobster.ca/wp-content/uploads/2018/01/NS_OHS-Requirements_Check-List.pdf)
-- [Nova Scotia Occupational Health and Safety Act (PDF)](https://www.coldwaterlobster.ca/wp-content/uploads/2018/01/NS_OHS_Act.pdf)
+- [Nova Scotia OHS requirements checklist (PDF)]({{ '/assets/files/NS_OHS-Requirements_Check-List.pdf' | relative_url }})
+- [Nova Scotia Occupational Health and Safety Act (PDF)]({{ '/assets/files/NS_OHS_Act.pdf' | relative_url }})

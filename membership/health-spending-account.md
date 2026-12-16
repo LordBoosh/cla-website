@@ -27,7 +27,7 @@ Life, critical illness and long-term disability insurance can be added. Life and
 
 ## Learn more
 
-- [Health benefits: frequently asked questions (PDF)](https://www.coldwaterlobster.ca/wp-content/uploads/2020/03/CLA-Health-Benefits-FAQ.pdf)
-- [Health spending account: general information (PDF)](https://www.coldwaterlobster.ca/wp-content/uploads/2020/03/HSA-General-Information.pdf)
+- [Health benefits: frequently asked questions (PDF)]({{ '/assets/files/CLA-Health-Benefits-FAQ.pdf' | relative_url }})
+- [Health spending account: general information (PDF)]({{ '/assets/files/HSA-General-Information.pdf' | relative_url }})
 - [Introduction video (YouTube)](https://www.youtube.com/watch?v=ueG1uzqgTr8)
 - Call the office at {{ site.data.contact.phone }} to sign up.

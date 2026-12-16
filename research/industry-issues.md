@@ -43,8 +43,8 @@ Our Marine Mammal sub-committee works with industry, DFO and independent scienti
 - **Report right whale sightings or interactions** to DFO: 1-844-800-8568.
 - **Dead, injured or entangled whales:** Marine Animal Response Society, 1-866-567-6277.
 - [DFO right whale sightings map](https://www.dfo-mpo.gc.ca/species-especes/mammals-mammiferes/narightwhale-baleinenoirean/alert-alerte/index-eng.html)
-- [Right whale measures quick guide (PDF)](https://www.coldwaterlobster.ca/wp-content/uploads/2021/06/NARW-Placemat-eng-FINAL.pdf)
-- [Marine species identification guide (PDF)](https://www.coldwaterlobster.ca/wp-content/uploads/2018/01/Marine_Species_Identification_Guide.pdf)
+- [Right whale measures quick guide (PDF)]({{ '/assets/files/NARW-Placemat-eng-FINAL.pdf' | relative_url }})
+- [Marine species identification guide (PDF)]({{ '/assets/files/Marine_Species_Identification_Guide.pdf' | relative_url }})
 - Gear marking and right whale notices are on the [news page]({{ '/news/' | relative_url }}).
 
 ## Marine protected areas
