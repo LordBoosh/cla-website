@@ -10,6 +10,12 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   {% include header.html %}
+  {% if page.hero_image %}
+  <figure class="home-photo">
+    <img src="{{ page.hero_image | relative_url }}" alt="{{ page.hero_alt }}">
+    {% if page.hero_credit %}<figcaption>{{ page.hero_credit }}</figcaption>{% endif %}
+  </figure>
+  {% endif %}
   <main id="main" class="container">
     {{ content }}
   </main>

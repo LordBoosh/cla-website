@@ -1,6 +1,9 @@
 ---
 layout: default
 title: Home
+hero_image: /assets/images/home-fisherman.jpg
+hero_alt: "A fisherman in a yellow rain jacket looks out over the ocean from the deck of a lobster boat."
+hero_credit: "Photo © Southwest Lobster Science Society"
 description: "The Coldwater Lobster Association represents lobster fishermen in LFA 34 and LFA 35 in southwest Nova Scotia: membership, safety, research and news."
 ---
 
