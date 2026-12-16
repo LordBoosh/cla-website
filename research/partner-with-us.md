@@ -1,6 +1,16 @@
 ---
 title: Partner with us
-summary: "For companies and researchers who want to work with lobster harvesters."
+summary: "Need fishermen on your research or product test? We can help."
 ---
 
-<p class="note">This page is a placeholder. Its content will be written in step 3 of the redesign.</p>
+We work on the water. We can offer experienced captains and crews, vessels and project management for research and applied testing, from first prototype to at-sea trials.
+
+Partners have worked with us on:
+
+- passive acoustic hydrophone deployments,
+- man-overboard devices,
+- ropeless and whale-safe fishing gear,
+- environmental monitoring, and
+- international film crews.
+
+If your company or research group is looking for an industry partner, contact the office at [{{ site.data.contact.email }}](mailto:{{ site.data.contact.email }}) or {{ site.data.contact.phone }}.

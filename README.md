@@ -17,10 +17,13 @@ hosting bill.
 |---|---|
 | Pages | One folder per menu section: `about/`, `membership/`, `safety/`, `research/`, `news/`, `contact/` |
 | Home page | `index.md` |
-| News items | `_posts/` (one file per item, named `YYYY-MM-DD-title.md`) |
+| News items and DFO notices | `_posts/` (one file per item, named `YYYY-MM-DD-title.md`) |
 | Menu | `_data/navigation.yml` |
 | Address, phone, email, office hours | `_data/contact.yml` |
 | Membership dues | `_data/membership.yml` |
+| Online form IDs (Formspree) | `_data/forms.yml` |
+| PDFs and documents | `assets/files/` |
+| Research project pages | `research/projects/` |
 | Colours and layout | `assets/css/site.css` |
 | Page frame (header, footer) | `_layouts/` and `_includes/` |
 | Publishing | `.github/workflows/pages.yml` (runs by itself) |
@@ -35,7 +38,8 @@ hosting bill.
 
 1. In `_config.yml`, set `url: "https://www.coldwaterlobster.ca"` and `baseurl: ""`.
 2. In **Settings > Pages > Custom domain**, enter `www.coldwaterlobster.ca` and tick **Enforce HTTPS** once offered.
-3. At the domain's DNS provider, point `www` at `lordboosh.github.io` (CNAME) and the bare domain at GitHub's Pages addresses. Leave the email (MX) records alone so admin@coldwaterlobster.ca keeps working.
+3. Old web addresses already redirect to their new pages (see `redirect_from` at the top of each page).
+4. At the domain's DNS provider, point `www` at `lordboosh.github.io` (CNAME) and the bare domain at GitHub's Pages addresses. Leave the email (MX) records alone so admin@coldwaterlobster.ca keeps working.
 
 ## Preview on your own computer (optional)
 

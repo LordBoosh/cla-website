@@ -1,7 +1,10 @@
 # Contact details shown in the footer and on the Contact page.
 # Edit here once and every page updates.
-# TODO (step 3): fill in the real address, phone and email.
-address: "Street address, Town, NS  Postal code"
-phone: "(902) 000-0000"
+address: "368 Main Street, Suite 105 (Lovitt Plaza), Yarmouth, NS  B5A 1E9"
+map_url: "https://www.google.com/maps/search/?api=1&query=368+Main+Street+Yarmouth+NS+B5A+1E9"
+phone: "(902) 742-5247"
 email: "admin@coldwaterlobster.ca"
+etransfer_email: "coldwaterlobster@gmail.com"
 office_hours: "Monday to Friday, 9 AM to 4 PM"
+facebook: "https://www.facebook.com/groups/949950655156958/"
+instagram: "https://www.instagram.com/coldwater_lobster/"

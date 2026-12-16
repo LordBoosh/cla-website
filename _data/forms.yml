@@ -1,0 +1,6 @@
+# Online forms are handled by Formspree (free plan: 50 submissions a month).
+# To turn a form on: sign up at formspree.io with admin@coldwaterlobster.ca,
+# create a form, and paste its ID (the part after /f/ in its address) below.
+# While an ID is empty, the page shows "call or email us" instead of the form.
+contact: ""
+membership: ""
