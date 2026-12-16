@@ -1,0 +1,7 @@
+# Contact details shown in the footer and on the Contact page.
+# Edit here once and every page updates.
+# TODO (step 3): fill in the real address, phone and email.
+address: "Street address, Town, NS  Postal code"
+phone: "(902) 000-0000"
+email: "admin@coldwaterlobster.ca"
+office_hours: "Monday to Friday, 9 AM to 4 PM"

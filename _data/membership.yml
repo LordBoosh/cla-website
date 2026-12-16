@@ -1,0 +1,8 @@
+# Membership dues. Change these when the fee changes; every page that shows
+# the fee reads it from here.
+dues: "$342"
+dues_breakdown: "$300 + $42 HST"
+membership_year: "April 1 to March 31"
+applies_to: "All members, LFA 34 and LFA 35"
+bycatch_note: >-
+  The bycatch fee is separate and is paid to the Southwest Lobster Science Society.
