@@ -1,0 +1,43 @@
+# The main menu. Order here is the order on the site.
+# Each section has a title, a link, and its pages (one level only).
+- title: About
+  url: /about/
+  children:
+    - { title: Who we are, url: /about/who-we-are/ }
+    - { title: Our fishery, url: /about/our-fishery/ }
+    - { title: Board and staff, url: /about/board-and-staff/ }
+    - { title: Awards and partners, url: /about/awards-and-partners/ }
+
+- title: Membership
+  url: /membership/
+  children:
+    - { title: Why join, url: /membership/why-join/ }
+    - { title: Join or renew, url: /membership/join-or-renew/ }
+    - { title: Member services, url: /membership/member-services/ }
+    - { title: Health spending account, url: /membership/health-spending-account/ }
+    - { title: Bursary, url: /membership/bursary/ }
+
+- title: Safety
+  url: /safety/
+  children:
+    - { title: Safety courses, url: /safety/courses/ }
+    - { title: Vessel safety regulations, url: /safety/vessel-regulations/ }
+    - { title: Safety binders and links, url: /safety/binders-and-links/ }
+
+- title: Research and issues
+  url: /research/
+  children:
+    - { title: Research projects, url: /research/projects/ }
+    - { title: Industry issues, url: /research/industry-issues/ }
+    - { title: Partner with us, url: /research/partner-with-us/ }
+
+- title: News
+  url: /news/
+  children:
+    - { title: Latest news and DFO notices, url: /news/ }
+    - { title: King Lobster magazine, url: /news/king-lobster/ }
+    - { title: Community, url: /news/community/ }
+    - { title: Useful links, url: /news/useful-links/ }
+
+- title: Contact
+  url: /contact/

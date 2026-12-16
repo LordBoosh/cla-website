@@ -1,0 +1,35 @@
+# Site settings for the Coldwater Lobster Association website.
+# After changing this file, the site rebuilds by itself in a minute or two.
+
+title: Coldwater Lobster Association
+description: >-
+  The Coldwater Lobster Association represents lobster harvesters in
+  LFA 34 and LFA 35 in southwest Nova Scotia.
+lang: en-CA
+
+# While the site lives at lordboosh.github.io/cla-website, baseurl must be
+# "/cla-website". At launch, when www.coldwaterlobster.ca points here,
+# change url to "https://www.coldwaterlobster.ca" and baseurl to "".
+url: "https://lordboosh.github.io"
+baseurl: "/cla-website"
+
+timezone: America/Halifax
+permalink: /news/:year/:month/:title/
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-redirect-from
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: page }
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+
+exclude:
+  - README.md
+  - EDITING.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
