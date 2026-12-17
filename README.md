@@ -8,8 +8,7 @@ free with GitHub Pages. There is no database, no plugins to update and no
 hosting bill.
 
 - **To change a page or add news:** read [EDITING.md](EDITING.md). You only need a web browser.
-- **Live site (before launch):** https://lordboosh.github.io/cla-website/
-- **Launch:** January 15, 2027, when coldwaterlobster.ca is pointed here.
+- **Live site:** https://www.coldwaterlobster.ca/
 
 ## Where things are
 
@@ -34,13 +33,13 @@ hosting bill.
 2. **Settings > Pages > Build and deployment > Source:** choose **GitHub Actions**.
 3. Merge a change to `main`. The **Actions** tab shows the publish run; when it turns green the site is live at the address above.
 
-## At launch (step 4, not yet)
+## Domain setup (done at launch)
 
 1. In `_config.yml`, set `url: "https://www.coldwaterlobster.ca"` and `baseurl: ""`.
 2. In **Settings > Pages > Custom domain**, enter `www.coldwaterlobster.ca` and tick **Enforce HTTPS** once offered.
 3. Old web addresses already redirect to their new pages (see `redirect_from` at the top of each page).
-4. At the domain's DNS provider, point `www` at `lordboosh.github.io` (CNAME) and the bare domain at GitHub's Pages addresses. Leave the email (MX) records alone so admin@coldwaterlobster.ca keeps working.
+4. At the domain's DNS provider, point `www` at `lordboosh.github.io` (CNAME) and the bare domain at GitHub's Pages addresses (A records 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153). Leave the email (MX) records alone so admin@coldwaterlobster.ca keeps working.
 
 ## Preview on your own computer (optional)
 
-Needs Ruby. Run `bundle install` once, then `bundle exec jekyll serve` and open http://localhost:4000/cla-website/.
+Needs Ruby. Run `bundle install` once, then `bundle exec jekyll serve` and open http://localhost:4000/.
