@@ -40,8 +40,7 @@ themselves about two minutes after you save.
 5. Click **Commit changes**. It appears at the top of the News page and on the home page.
 
 To attach a PDF (such as a DFO notice), upload it into the `assets/files` folder with **Add file > Upload files**, then link to it in the news item:
-`[Read the notice (PDF)](/cla-website/assets/files/notice-name.pdf)`
-(After launch, drop the `/cla-website` part.)
+`[Read the notice (PDF)](/assets/files/notice-name.pdf)`
 
 ## Add a research project
 

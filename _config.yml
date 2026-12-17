@@ -7,11 +7,10 @@ description: >-
   LFA 34 and LFA 35 in southwest Nova Scotia.
 lang: en-CA
 
-# While the site lives at lordboosh.github.io/cla-website, baseurl must be
-# "/cla-website". At launch, when www.coldwaterlobster.ca points here,
-# change url to "https://www.coldwaterlobster.ca" and baseurl to "".
-url: "https://lordboosh.github.io"
-baseurl: "/cla-website"
+# The site's web address. (Before launch it lived at
+# lordboosh.github.io/cla-website with baseurl "/cla-website".)
+url: "https://www.coldwaterlobster.ca"
+baseurl: ""
 
 timezone: America/Halifax
 permalink: /news/:year/:month/:title/
